@@ -16,10 +16,10 @@ A modern, responsive cryptocurrency dashboard built with React, Vite, and Tailwi
 - **Frontend**: React 19, React Router DOM
 - **Build Tool**: Vite
 - **Styling**: Tailwind CSS
-- **Charts**: Chart.js with React Chart.js 2
+- **Charts**: Chart.js with React Chart.js 2 and date-fns adapter
 - **API**: CoinGecko API
 - **State Management**: React Hooks
-- **Icons**: React Icons
+- **Loading Indicators**: React Spinners
 
 ## 🚀 Getting Started
 
@@ -48,8 +48,8 @@ A modern, responsive cryptocurrency dashboard built with React, Vite, and Tailwi
    Create a `.env` file in the root directory:
 
    ```env
-   VITE_API_URL=/api/coins/markets?vs_currency=usd
-   VITE_COIN_API_URL=/api/coins
+   VITE_API_URL=https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd
+   VITE_COIN_API_URL=https://api.coingecko.com/api/v3/coins
    ```
 
 4. **Start the development server**
@@ -93,8 +93,7 @@ crypto-dash/
 ├── index.html
 ├── package.json
 ├── README.md
-├── vite.config.js
-└── tailwind.config.js
+└── vite.config.js
 ```
 
 ## 🔧 Available Scripts
@@ -111,7 +110,25 @@ The app uses CoinGecko's free API with the following endpoints:
 - **Markets**: `https://api.coingecko.com/api/v3/coins/markets`
 - **Coin Details**: `https://api.coingecko.com/api/v3/coins/{id}`
 
-**Note**: For development, API requests are proxied through Vite to avoid CORS issues. In production, ensure your hosting platform supports cross-origin requests or implement server-side proxying.
+**Note**: The app directly connects to CoinGecko's API endpoints. Ensure your hosting platform supports cross-origin requests if deploying to production.
+
+## 📦 Dependencies
+
+### Main Dependencies
+- **React 19.1.1** - Latest React version with modern features
+- **React Router DOM 7.9.3** - Client-side routing
+- **Chart.js 4.5.0** - Data visualization library
+- **React Chart.js 2 5.3.0** - React wrapper for Chart.js
+- **chartjs-adapter-date-fns 3.0.0** - Date adapter for Chart.js
+- **date-fns 4.1.0** - Date utility library
+- **React Spinners 0.17.0** - Loading spinner components
+- **Tailwind CSS 4.1.14** - Utility-first CSS framework
+- **@tailwindcss/vite 4.1.14** - Vite plugin for Tailwind CSS
+
+### Development Dependencies
+- **Vite 7.1.7** - Build tool and development server
+- **ESLint 9.36.0** - Code linting
+- **@vitejs/plugin-react 5.0.4** - React plugin for Vite
 
 ## 📄 License
 
