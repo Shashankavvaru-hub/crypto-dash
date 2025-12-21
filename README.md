@@ -1,5 +1,7 @@
 # 🚀 Crypto Dash
 
+[🔗 Live Demo](https://crypto-dash-xi-nine.vercel.app/)
+
 A modern, responsive cryptocurrency dashboard built with React, Vite, and Tailwind CSS. View real-time cryptocurrency data, filter and sort coins, and explore detailed coin information with interactive charts.
 
 ## ✨ Features
